@@ -383,7 +383,7 @@ body:has(.teaching-page) > article > header h1 {
     <article class="teaching-resource">
       <p><strong>A Colonial “Return of Martin Guerre”?</strong></p>
       <p>In this methods course exercise, students analyze testimony in a colonial identity theft case. Inspired by Natalie Zemon Davis’s classic microhistory.</p>
-      <p><strong><a href="https://docs.google.com/document/d/1UW6d3K77pzmF_aZJLdBuh1gwqzq8VWRb/preview">View exercise...</a></strong></p>
+      <p><strong><a href="https://drive.google.com/file/d/1qIdTgcpd4idne7obKKnIkE9WgUh8H2Mw/view?usp=sharing">View exercise...</a></strong></p>
     </article>
 
     <article class="teaching-resource">
