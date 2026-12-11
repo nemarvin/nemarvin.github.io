@@ -3,9 +3,9 @@ layout: page
 title: "Digital Projects"
 ---
 
-<!-- Digital Projects: editorial portfolio, using the site's paper palette. -->
+<!-- Digital Projects: editorial portfolio with matching Scholarship typography. -->
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');
 
 html:has(.digital-projects-page) body,
 body:has(.digital-projects-page) > article,
@@ -14,16 +14,17 @@ body:has(.digital-projects-page) > article > header {
 }
 body:has(.digital-projects-page) > article > header,
 body:has(.digital-projects-page) > article > header h1 {
-  text-align: center !important;
-  text-align-last: center !important;
+  text-align: left !important;
+  text-align-last: left !important;
 }
 body:has(.digital-projects-page) > article > header h1,
 body:has(.digital-projects-page) > article > header h1 a {
   color: #332f2b !important;
-  font-family: "Source Serif 4", Georgia, serif;
-  font-size: clamp(1.8rem, 4vw, 2.45rem) !important;
-  font-weight: 600;
-  letter-spacing: -.025em;
+  font-family: Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-size: clamp(1.5rem, 3vw, 1.8rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.25;
+  letter-spacing: normal;
 }
 .digital-projects-page {
   --ink: #332f2b;
@@ -31,14 +32,13 @@ body:has(.digital-projects-page) > article > header h1 a {
   --accent: #802e30;
   --rule: #d6c9b8;
   --surface: #faf6ed;
-  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --sans: Roboto, "Helvetica Neue", Arial, sans-serif;
   box-sizing: border-box;
   max-width: 70rem;
   margin: 0 auto;
   padding: 0 0 1rem;
   color: var(--ink);
-  font: 400 17px/1.68 var(--sans);
+  font: 400 18px/1.68 var(--sans);
   text-align: left !important;
   text-align-last: auto !important;
   overflow-wrap: anywhere;
@@ -47,6 +47,7 @@ body:has(.digital-projects-page) > article > header h1 a {
 .digital-projects-page *::after { box-sizing: border-box; }
 .digital-projects-page p, .digital-projects-page li,
 .digital-projects-page ul, .digital-projects-page summary {
+  font-family: var(--sans);
   text-align: left !important;
   text-align-last: auto !important;
 }
@@ -62,11 +63,10 @@ body:has(.digital-projects-page) > article > header h1 a {
   outline-offset: 4px;
 }
 .digital-projects-page .project-intro {
-  margin: .5rem auto 1.5rem;
-  max-width: 38rem;
-  text-align: center !important;
-  color: var(--muted);
-  font: italic 1.12rem/1.55 var(--serif);
+  margin: .5rem 0 1.5rem;
+  text-align: left !important;
+  color: var(--ink);
+  font: 400 .95em/1.6 var(--sans);
 }
 .digital-projects-page .project-index {
   display: flex;
@@ -112,8 +112,16 @@ body:has(.digital-projects-page) > article > header h1 a {
 }
 .digital-projects-page .project-title {
   display: block;
-  font: 600 clamp(1.35rem, 3.2vw, 1.9rem)/1.22 var(--serif);
-  letter-spacing: -.018em;
+  font: 600 clamp(1.35rem, 2.8vw, 1.6rem)/1.3 var(--sans);
+  letter-spacing: normal;
+}
+.digital-projects-page .project-heading::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 2px;
+  margin-top: .7rem;
+  background: var(--accent);
 }
 .digital-projects-page .project-group > summary::after {
   content: "+";
@@ -230,7 +238,7 @@ body:has(.digital-projects-page) > article > header h1 a {
   text-align: center !important;
 }
 @media (max-width: 540px) {
-  .digital-projects-page { font-size: 16px; }
+  .digital-projects-page { font-size: 17px; }
   .digital-projects-page .project-images--pair { grid-template-columns: minmax(0, 1fr); }
   .digital-projects-page .project-group { margin-bottom: 1.4rem; }
   .digital-projects-page .project-index { gap: .4rem .9rem; margin-bottom: 1.4rem; }
