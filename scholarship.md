@@ -214,8 +214,8 @@ body:has(.scholarship-page) > article > header h1 a {
   <nav class="scholarship-index" aria-label="Jump to a publication category">
     <a href="#articles-and-book-chapters-publications">Articles &amp; Book Chapters</a>
     <a href="#essays-publications">Essays</a>
-    <a href="#dissertation-publications">Dissertation</a>
     <a href="#public-scholarship-publications">Public Scholarship</a>
+    <a href="#dissertation-publications">Dissertation</a>
   </nav>
 
   <!-- ARTICLES AND BOOK CHAPTERS -->
@@ -319,26 +319,6 @@ body:has(.scholarship-page) > article > header h1 a {
     </div>
   </details>
 
-  <!-- DISSERTATION -->
-  <details class="scholarship-group" id="dissertation" open>
-    <summary>
-      <span class="scholarship-heading">
-        <span class="scholarship-title">Dissertation</span>
-      </span>
-    </summary>
-    <div class="scholarship-body scholarship-list" id="dissertation-publications">
-
-      <div class="scholarship-item">
-        <p>
-          <strong>
-            <a href="https://drive.google.com/file/d/1ywHXi5mUUO-OqxAZwqNq_DLvdJ8_UHwt/view?usp=sharing">Ph.D. Dissertation</a>
-          </strong>
-        </p>
-      </div>
-
-    </div>
-  </details>
-
   <!-- PUBLIC SCHOLARSHIP -->
   <details class="scholarship-group" id="public-scholarship" open>
     <summary>
@@ -382,6 +362,26 @@ body:has(.scholarship-page) > article > header h1 a {
         <p>
           <strong>
             <a href="https://www.portail-esclavage-reunion.fr/dossiers-documentaires/laffaire-abby-guy-le-combat-dune-femme-pour-la-liberte-dans-le-sud-des-etats-unis-exposition-musee-de-villele/">“L’affaire Abby Guy : Le combat d’une femme pour la liberté dans le Sud des États-Unis”</a>
+          </strong>
+        </p>
+      </div>
+
+    </div>
+  </details>
+
+  <!-- DISSERTATION -->
+  <details class="scholarship-group" id="dissertation" open>
+    <summary>
+      <span class="scholarship-heading">
+        <span class="scholarship-title">Dissertation</span>
+      </span>
+    </summary>
+    <div class="scholarship-body scholarship-list" id="dissertation-publications">
+
+      <div class="scholarship-item">
+        <p>
+          <strong>
+            <a href="https://drive.google.com/file/d/1ywHXi5mUUO-OqxAZwqNq_DLvdJ8_UHwt/view?usp=sharing">Ph.D. Dissertation</a>
           </strong>
         </p>
       </div>
