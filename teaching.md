@@ -3,148 +3,127 @@ layout: page
 title: "Teaching Materials"
 ---
 
-<!-- Teaching Materials page: seamless Arkansas Créole Paper palette, Roboto typeface, existing Jekyll shell. -->
-
+<!-- Coordinated academic portfolio: matching Scholarship and Digital Projects. -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');
-/*
-  In this site's Jekyll layout, the page heading sits OUTSIDE .teaching-page.
-  Color the existing page rather than introducing an inset paper-colored panel.
-  The selectors below activate ONLY on a page containing .teaching-page.
-  The theme's dark outer surround and navigation structure are retained.
-*/
+
 html:has(.teaching-page) body,
 body:has(.teaching-page) > article,
 body:has(.teaching-page) > article > header {
-  background-color: #f4efe4 !important;
+  background: #f4efe4 !important;
 }
-
-/* Center the Jekyll-generated page title, without changing the site navigation. */
 body:has(.teaching-page) > article > header,
 body:has(.teaching-page) > article > header h1 {
-  text-align: center !important;
-  text-align-last: center !important;
+  text-align: left !important;
+  text-align-last: left !important;
 }
 body:has(.teaching-page) > article > header h1,
 body:has(.teaching-page) > article > header h1 a {
   color: #332f2b !important;
-  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-size: clamp(1.5rem, 3vw, 1.8rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.25;
+  letter-spacing: normal;
 }
-body:has(.teaching-page) > article > header h1 {
-  font-size: 1.5rem !important;
-}
-
 .teaching-page {
-  --teaching-paper: #f4efe4;
-  --teaching-ink: #332f2b;
-  --teaching-muted: #746b62;
-  --teaching-rule: #8a2f2f;
-  --teaching-soft-rule: #d4c8b8;
-  --teaching-link: #7b2929;
-  --teaching-link-hover: #4f1717;
-
-  /* No nested panel or second level of padding/framing. */
+  --ink: #332f2b;
+  --muted: #6e6359;
+  --accent: #802e30;
+  --rule: #d6c9b8;
+  --surface: #faf6ed;
+  --sans: Roboto, "Helvetica Neue", Arial, sans-serif;
   box-sizing: border-box;
-  max-width: none;
-  margin: 0;
-  padding: 0;
-  background: transparent;
-  color: var(--teaching-ink);
-  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
-  font-size: 18px;
-  line-height: 1.68;
-
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 0 0 1rem;
+  color: var(--ink);
+  font: 400 18px/1.68 var(--sans);
+  text-align: left !important;
+  text-align-last: auto !important;
+  overflow-wrap: anywhere;
+}
+.teaching-page *, .teaching-page *::before,
+.teaching-page *::after { box-sizing: border-box; }
+.teaching-page p, .teaching-page li,
+.teaching-page ul, .teaching-page summary {
+  font-family: var(--sans);
   text-align: left !important;
   text-align-last: auto !important;
 }
-
-/* Override site-wide justification at every level, including short snippets. */
-.teaching-page h2,
-.teaching-page h3,
-.teaching-page h4,
-.teaching-page p,
-.teaching-page article,
-.teaching-page section,
-.teaching-page .teaching-course > div,
-.teaching-page a {
-  text-align: left !important;
-  text-align-last: auto !important;
+.teaching-page a, .teaching-page a:visited {
+  color: var(--accent) !important;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+.teaching-page a:hover { color: #4f1717 !important; }
+.teaching-page a:focus-visible,
+.teaching-page summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 
-.teaching-page *, .teaching-page *::before, .teaching-page *::after {
-  box-sizing: border-box;
+.teaching-page .teaching-index {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .45rem 1.2rem;
+  padding: .95rem .5rem;
+  margin: 0 0 2rem;
+  border-block: 1px solid var(--rule);
+  font: 500 .83rem/1.5 var(--sans);
 }
-
+.teaching-page .teaching-index a { text-decoration: none; }
+.teaching-page .teaching-index a:hover { text-decoration: underline; }
+.teaching-page .teaching-section {
+  margin: 0 0 2.1rem;
+  padding: clamp(1.1rem, 3vw, 1.8rem);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--surface);
+  box-shadow: 0 3px 12px rgba(59, 43, 28, .045);
+  scroll-margin-top: 1rem;
+}
 .teaching-page h2 {
-  margin: 0 0 1.65rem;
+  margin: 0 0 1.4rem;
   padding: 0;
   border: 0 !important;
-  color: var(--teaching-ink);
-  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
-  font-size: 1.4rem;
-  font-weight: 600;
-  line-height: 1.25;
-  text-align: center !important;
-  text-align-last: center !important;
+  color: var(--ink);
+  font: 600 clamp(1.35rem, 2.8vw, 1.6rem)/1.3 var(--sans);
+  letter-spacing: normal;
+  text-align: left !important;
+  text-align-last: left !important;
 }
-
 .teaching-page h2::after {
   content: "";
   display: block;
   width: 72px;
   height: 2px;
-  margin: 0.7rem auto 0;
-  background: var(--teaching-rule);
+  margin-top: .7rem;
+  background: var(--accent);
 }
-
-.teaching-page a,
-.teaching-page a:visited {
-  color: var(--teaching-link) !important;
-  text-underline-offset: 0.12em;
-}
-
-.teaching-page a:hover,
-.teaching-page a:focus {
-  color: var(--teaching-link-hover) !important;
-  text-decoration-color: currentColor;
-}
-
-.teaching-page .teaching-feature,
-.teaching-page .teaching-course,
-.teaching-page .teaching-resource {
-  border-bottom: 1px solid var(--teaching-soft-rule);
-}
-
-.teaching-page .teaching-feature {
-  padding: 0.3rem 0 1.25rem;
-  margin-bottom: 1.15rem;
-}
-
-.teaching-page .teaching-feature p,
-.teaching-page .teaching-resource p {
-  margin: 0 0 0.7rem;
-}
-
-.teaching-page .teaching-feature p:last-child,
-.teaching-page .teaching-resource p:last-child,
-.teaching-page .teaching-course p:last-child {
-  margin-bottom: 0;
-}
-
 .teaching-page .teaching-course-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
-  column-gap: 1.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  gap: .85rem;
+  align-items: stretch;
 }
-
+.teaching-page .teaching-course,
+.teaching-page .teaching-resource {
+  padding: .85rem;
+  margin: 0;
+  min-width: 0;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: transparent;
+  text-align: left !important;
+}
 .teaching-page .teaching-course {
   display: grid;
   grid-template-columns: 100px minmax(0, 1fr);
-  gap: 0.95rem;
+  gap: .85rem;
   align-items: start;
-  padding: 1.35rem 0;
 }
-
 .teaching-page .teaching-course img {
   display: block;
   width: 100%;
@@ -153,79 +132,61 @@ body:has(.teaching-page) > article > header h1 {
   object-fit: contain;
   object-position: top left;
 }
-
-/* Use the same card structure for OER items, but crop thumbnails to match the visual size
-   of the syllabus thumbnails even when the source images are tall or irregular. */
 .teaching-page .teaching-course.teaching-course--feature img {
   height: 150px;
   max-height: none;
   object-fit: cover;
   object-position: center top;
-  border: 1px solid var(--teaching-soft-rule);
+  border: 1px solid var(--rule);
 }
-
-.teaching-page .teaching-course p {
-  margin: 0 0 0.55rem;
-  font-size: 0.88em;
-  line-height: 1.5;
+.teaching-page .teaching-course p,
+.teaching-page .teaching-resource p {
+  margin: 0 0 .55rem;
+  font: 400 .88em/1.55 var(--sans);
 }
-
-.teaching-page .teaching-course p:first-child {
-  font-size: 0.97em;
+.teaching-page .teaching-course p:first-child,
+.teaching-page .teaching-resource p:first-child {
+  font-size: .97em;
   line-height: 1.4;
 }
-
-.teaching-page .teaching-resource {
-  padding: 1rem 0;
-}
-
+.teaching-page .teaching-course p:last-child,
+.teaching-page .teaching-resource p:last-child { margin-bottom: 0; }
+.teaching-page .teaching-resource + .teaching-resource { margin-top: .85rem; }
 .teaching-page .teaching-interlude {
-  width: 58%;
-  max-width: 420px;
-  margin: 2.4rem auto 2.65rem;
+  width: min(75%, 360px);
+  margin: 1.65rem auto 0;
+  padding: .5rem;
+  border: 1px solid var(--rule);
+  background: var(--surface);
 }
-
-.teaching-page .teaching-interlude img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.teaching-page .teaching-section {
-  margin-bottom: 2.2rem;
-}
-
+.teaching-page .teaching-interlude img { display: block; width: 100%; height: auto; }
 .teaching-page > p:last-child {
-  margin: 2rem 0 0;
-  font-size: 0.84em;
+  margin: 1.4rem 0 0;
+  font-size: .8rem;
+  text-align: center !important;
 }
-
 @media (max-width: 540px) {
-  .teaching-page {
-    font-size: 17px;
-    line-height: 1.6;
-  }
-
-  .teaching-page h2 {
-    font-size: 1.3rem;
-  }
-
-  body:has(.teaching-page) > article > header h1 {
-    font-size: 1.35rem !important;
-  }
-
-  .teaching-page .teaching-course {
-    grid-template-columns: 86px minmax(0, 1fr);
-    gap: 0.8rem;
-  }
-
-  .teaching-page .teaching-interlude {
-    width: 78%;
-  }
+  .teaching-page { font-size: 17px; line-height: 1.6; }
+  .teaching-page .teaching-section { margin-bottom: 1.4rem; }
+  .teaching-page .teaching-index { gap: .4rem .9rem; margin-bottom: 1.4rem; }
+  .teaching-page .teaching-course { grid-template-columns: 80px minmax(0, 1fr); gap: .65rem; }
+}
+@media (max-width: 360px) {
+  .teaching-page .teaching-course { grid-template-columns: minmax(0, 1fr); }
+  .teaching-page .teaching-course img { width: 100px; }
+}
+@media print {
+  .teaching-page .teaching-index, .teaching-page > p:last-child { display: none; }
+  .teaching-page .teaching-section { box-shadow: none; }
 }
 </style>
 
 <div class="teaching-page">
+  <nav class="teaching-index" aria-label="Jump to teaching materials">
+    <a href="#teaching-oer">Open Educational Resources</a>
+    <a href="#teaching-syllabi">Course Syllabi</a>
+    <a href="#teaching-resources">Additional Teaching Resources</a>
+  </nav>
 
   <section class="teaching-section" aria-labelledby="teaching-oer">
     <h2 id="teaching-oer">Open Educational Resources</h2>
