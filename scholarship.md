@@ -219,7 +219,7 @@ body:has(.scholarship-page) > article > header h1 a {
   </nav>
 
   <!-- ARTICLES AND BOOK CHAPTERS -->
-  <details class="scholarship-group" id="articles-and-book-chapters">
+  <details class="scholarship-group" id="articles-and-book-chapters" open>
     <summary>
       <span class="scholarship-heading">
         <span class="scholarship-title">Articles &amp; Book Chapters</span>
@@ -275,7 +275,7 @@ body:has(.scholarship-page) > article > header h1 a {
   </details>
 
   <!-- ESSAYS -->
-  <details class="scholarship-group" id="essays">
+  <details class="scholarship-group" id="essays" open>
     <summary>
       <span class="scholarship-heading">
         <span class="scholarship-title">Essays</span>
@@ -320,7 +320,7 @@ body:has(.scholarship-page) > article > header h1 a {
   </details>
 
   <!-- DISSERTATION -->
-  <details class="scholarship-group" id="dissertation">
+  <details class="scholarship-group" id="dissertation" open>
     <summary>
       <span class="scholarship-heading">
         <span class="scholarship-title">Dissertation</span>
@@ -340,7 +340,7 @@ body:has(.scholarship-page) > article > header h1 a {
   </details>
 
   <!-- PUBLIC SCHOLARSHIP -->
-  <details class="scholarship-group" id="public-scholarship">
+  <details class="scholarship-group" id="public-scholarship" open>
     <summary>
       <span class="scholarship-heading">
         <span class="scholarship-title">Public Scholarship</span>
