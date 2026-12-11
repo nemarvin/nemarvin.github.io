@@ -3,243 +3,203 @@ layout: page
 title: "Scholarship"
 ---
 
-<!-- Scholarship page: collapsible publication lists with Paper/Roboto styling. -->
-
+<!-- Scholarship: editorial portfolio with matching Digital Projects typography. -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');
 
-/* Style the existing Jekyll page, not an additional inset panel. */
 html:has(.scholarship-page) body,
 body:has(.scholarship-page) > article,
 body:has(.scholarship-page) > article > header {
-  background-color: #f4efe4 !important;
+  background: #f4efe4 !important;
 }
-
 body:has(.scholarship-page) > article > header,
 body:has(.scholarship-page) > article > header h1 {
   text-align: left !important;
   text-align-last: left !important;
 }
-
 body:has(.scholarship-page) > article > header h1,
 body:has(.scholarship-page) > article > header h1 a {
   color: #332f2b !important;
-  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
-}
-
-body:has(.scholarship-page) > article > header h1 {
-  font-size: 1.5rem !important;
-}
-
-.scholarship-page {
-  --scholarship-ink: #332f2b;
-  --scholarship-muted: #746b62;
-  --scholarship-rule: #8a2f2f;
-  --scholarship-soft-rule: #d4c8b8;
-  --scholarship-link: #7b2929;
-  --scholarship-link-hover: #4f1717;
-
-  box-sizing: border-box;
-  max-width: none;
-  margin: 0;
-  padding: 0;
-  background: transparent;
-  color: var(--scholarship-ink);
-  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
-  font-size: 18px;
-  line-height: 1.68;
-  text-align: left !important;
-  text-align-last: auto !important;
-}
-
-.scholarship-page *,
-.scholarship-page *::before,
-.scholarship-page *::after {
-  box-sizing: border-box;
-}
-
-/* Prevent inherited justification or centering. */
-.scholarship-page p,
-.scholarship-page .scholarship-item,
-.scholarship-page .scholarship-item a,
-.scholarship-page .scholarship-intro {
-  text-align: left !important;
-  text-align-last: auto !important;
-}
-
-/* Links */
-.scholarship-page a,
-.scholarship-page a:visited {
-  color: var(--scholarship-link) !important;
-  text-underline-offset: 0.12em;
-}
-
-.scholarship-page a:hover,
-.scholarship-page a:focus {
-  color: var(--scholarship-link-hover) !important;
-  text-decoration-color: currentColor;
-}
-
-/* Introduction */
-.scholarship-page .scholarship-intro {
-  margin: 0 0 1.4rem;
-  font-size: 0.92em;
-}
-
-/* Collapsible publication categories.
-   Each full-width divider is exactly 2px thick.
-   Borders occur only once between adjacent sections. */
-.scholarship-page details.scholarship-group {
-  margin: 0;
-  border-top: 2px solid var(--scholarship-soft-rule);
-  border-bottom: 0;
-}
-
-.scholarship-page details.scholarship-group:last-of-type {
-  border-bottom: 2px solid var(--scholarship-soft-rule);
-}
-
-/* Section headings */
-.scholarship-page details.scholarship-group > summary {
-  display: block;
-  position: relative;
-  margin: 0;
-  padding: 1.3rem 2.5rem 1.4rem 0;
-  cursor: pointer;
-  list-style: none;
-  color: var(--scholarship-ink);
-  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
-  font-size: 1.35rem;
-  font-weight: 600;
+  font-family: Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-size: clamp(1.5rem, 3vw, 1.8rem) !important;
+  font-weight: 700 !important;
   line-height: 1.25;
+  letter-spacing: normal;
+}
+.scholarship-page {
+  --ink: #332f2b;
+  --muted: #6e6359;
+  --accent: #802e30;
+  --rule: #d6c9b8;
+  --surface: #faf6ed;
+  --sans: Roboto, "Helvetica Neue", Arial, sans-serif;
+  box-sizing: border-box;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 0 0 1rem;
+  color: var(--ink);
+  font: 400 18px/1.68 var(--sans);
   text-align: left !important;
-  text-align-last: left !important;
+  text-align-last: auto !important;
+  overflow-wrap: anywhere;
 }
-
-.scholarship-page details.scholarship-group > summary::-webkit-details-marker {
-  display: none;
+.scholarship-page *, .scholarship-page *::before,
+.scholarship-page *::after { box-sizing: border-box; }
+.scholarship-page p, .scholarship-page li,
+.scholarship-page ul, .scholarship-page summary {
+  font-family: var(--sans);
+  text-align: left !important;
+  text-align-last: auto !important;
 }
-
-.scholarship-page details.scholarship-group > summary::marker {
-  content: "";
+.scholarship-page a, .scholarship-page a:visited {
+  color: var(--accent) !important;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
 }
-
-/* Short burgundy accent line */
-.scholarship-page details.scholarship-group > summary::after {
+.scholarship-page a:hover { color: #4f1717 !important; }
+.scholarship-page a:focus-visible,
+.scholarship-page summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.scholarship-page .scholarship-intro {
+  margin: .5rem 0 1.5rem;
+  text-align: left !important;
+  color: var(--ink);
+  font: 400 .95em/1.6 var(--sans);
+}
+.scholarship-page .scholarship-index {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .45rem 1.2rem;
+  padding: .95rem .5rem;
+  margin: 0 0 2rem;
+  border-block: 1px solid var(--rule);
+  font: 500 .83rem/1.5 var(--sans);
+}
+.scholarship-page .scholarship-index a { text-decoration: none; }
+.scholarship-page .scholarship-index a:hover { text-decoration: underline; }
+.scholarship-page .scholarship-group {
+  margin: 0 0 2.1rem;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--surface);
+  box-shadow: 0 3px 12px rgba(59, 43, 28, .045);
+  scroll-margin-top: 1rem;
+}
+.scholarship-page .scholarship-group > summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.65rem;
+  align-items: center;
+  gap: .5rem 1rem;
+  list-style: none;
+  cursor: pointer;
+  padding: clamp(1.1rem, 3vw, 1.8rem);
+  color: var(--ink);
+  border: 0;
+}
+.scholarship-page .scholarship-group > summary::-webkit-details-marker { display: none; }
+.scholarship-page .scholarship-group > summary::marker { content: ""; }
+.scholarship-page .scholarship-heading { display: block; min-width: 0; }
+.scholarship-page .scholarship-title {
+  display: block;
+  font: 600 clamp(1.35rem, 2.8vw, 1.6rem)/1.3 var(--sans);
+  letter-spacing: normal;
+}
+.scholarship-page .scholarship-heading::after {
   content: "";
   display: block;
   width: 72px;
   height: 2px;
-  margin: 0.7rem 0 0;
-  background: var(--scholarship-rule);
+  margin-top: .7rem;
+  background: var(--accent);
 }
-
-/* Expand/collapse symbols */
-.scholarship-page details.scholarship-group > summary::before {
+.scholarship-page .scholarship-group > summary::after {
   content: "+";
-  position: absolute;
-  right: 0.65rem;
-  top: 1.3rem;
-  color: var(--scholarship-link);
-  font-size: 1.35rem;
-  font-weight: 400;
+  display: grid;
+  place-items: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  color: var(--accent);
+  font: 400 1.2rem/1 var(--sans);
 }
-
-.scholarship-page details.scholarship-group[open] > summary::before {
-  content: "−";
+.scholarship-page .scholarship-group[open] > summary::after { content: "−"; }
+.scholarship-page .scholarship-group > summary:hover .scholarship-title { color: var(--accent); }
+.scholarship-page .scholarship-body {
+  padding: 0 clamp(1.1rem, 3vw, 1.8rem) clamp(1.25rem, 3vw, 1.8rem);
+  min-width: 0;
 }
-
-.scholarship-page details.scholarship-group > summary:hover {
-  color: var(--scholarship-link);
-}
-
-.scholarship-page details.scholarship-group > summary:focus-visible {
-  outline: 2px solid var(--scholarship-rule);
-  outline-offset: -2px;
-}
-
-/* Single-column publication lists */
+/* Publication entries: preserve all existing thumbnails, embeds, and links. */
 .scholarship-page .scholarship-list {
-  padding: 0.15rem 0 1.4rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .85rem;
+  align-items: stretch;
 }
-
 .scholarship-page .scholarship-item {
-  margin: 0;
-  padding: 1.15rem 0;
-  border-bottom: 1px solid var(--scholarship-soft-rule);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .65rem;
+  min-width: 0;
+  padding: .85rem;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: transparent;
 }
-
-.scholarship-page .scholarship-item:last-child {
-  border-bottom: 0;
-}
-
-/* Publication images */
 .scholarship-page .scholarship-item img {
   display: block;
-  width: 200px;
+  width: auto;
   max-width: 100%;
+  max-height: 210px;
   height: auto;
-  margin: 0 0 0.45rem;
+  object-fit: contain;
+  object-position: left top;
+  margin: 0;
+  border: 0;
+  box-shadow: none;
 }
-
-/* Publication text */
-.scholarship-page .scholarship-item p {
-  margin: 0 0 0.5rem;
-  font-size: 0.95em;
-  line-height: 1.55;
-}
-
-.scholarship-page .scholarship-item p:last-child {
-  margin-bottom: 0;
-}
-
-/* Embedded publication */
 .scholarship-page .scholarship-item iframe {
   display: block;
   width: 300px;
   max-width: 100%;
   height: 260px;
-  margin-bottom: 0.45rem;
   border: 0;
 }
-
-/* Decorative image */
+.scholarship-page .scholarship-item p {
+  margin: 0;
+  font: 400 .95em/1.5 var(--sans);
+}
+.scholarship-page .scholarship-item strong { font-weight: 500; }
+.scholarship-page .scholarship-item a { overflow-wrap: anywhere; }
 .scholarship-page .scholarship-interlude {
-  width: 58%;
-  max-width: 420px;
-  margin: 2.4rem auto 2.65rem;
+  width: min(75%, 360px);
+  margin: 3rem auto 1.2rem;
+  padding: .5rem;
+  border: 1px solid var(--rule);
+  background: var(--surface);
 }
-
-.scholarship-page .scholarship-interlude img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-/* Back to top */
+.scholarship-page .scholarship-interlude img { display: block; width: 100%; height: auto; }
 .scholarship-page .scholarship-back {
-  margin: 2rem 0 0;
-  font-size: 0.84em;
+  margin: 1.4rem 0 0;
+  font-size: .8rem;
+  text-align: center !important;
 }
-
-/* Mobile styling */
 @media (max-width: 540px) {
-  .scholarship-page {
-    font-size: 17px;
-    line-height: 1.6;
-  }
-
-  body:has(.scholarship-page) > article > header h1 {
-    font-size: 1.35rem !important;
-  }
-
-  .scholarship-page details.scholarship-group > summary {
-    font-size: 1.25rem;
-  }
-
-  .scholarship-page .scholarship-interlude {
-    width: 78%;
-  }
+  .scholarship-page { font-size: 17px; }
+  .scholarship-page .scholarship-group { margin-bottom: 1.4rem; }
+  .scholarship-page .scholarship-index { gap: .4rem .9rem; margin-bottom: 1.4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scholarship-page * { transition: none !important; }
+}
+@media print {
+  .scholarship-page .scholarship-index, .scholarship-page .scholarship-back,
+  .scholarship-page .scholarship-group > summary::after { display: none; }
+  .scholarship-page .scholarship-group { box-shadow: none; }
 }
 </style>
 
@@ -250,10 +210,22 @@ body:has(.scholarship-page) > article > header h1 {
     <a href="https://scholar.google.com/citations?user=8jtmeYUAAAAJ&amp;hl=en">Google Scholar profile</a>.
   </p>
 
+
+  <nav class="scholarship-index" aria-label="Jump to a publication category">
+    <a href="#articles-and-book-chapters-publications">Articles &amp; Book Chapters</a>
+    <a href="#essays-publications">Essays</a>
+    <a href="#dissertation-publications">Dissertation</a>
+    <a href="#public-scholarship-publications">Public Scholarship</a>
+  </nav>
+
   <!-- ARTICLES AND BOOK CHAPTERS -->
-  <details class="scholarship-group">
-    <summary>Articles &amp; Book Chapters</summary>
-    <div class="scholarship-list">
+  <details class="scholarship-group" id="articles-and-book-chapters">
+    <summary>
+      <span class="scholarship-heading">
+        <span class="scholarship-title">Articles &amp; Book Chapters</span>
+      </span>
+    </summary>
+    <div class="scholarship-body scholarship-list" id="articles-and-book-chapters-publications">
 
       <div class="scholarship-item">
         <img src="{{ site.baseurl }}/pub5.png"
@@ -303,9 +275,13 @@ body:has(.scholarship-page) > article > header h1 {
   </details>
 
   <!-- ESSAYS -->
-  <details class="scholarship-group">
-    <summary>Essays</summary>
-    <div class="scholarship-list">
+  <details class="scholarship-group" id="essays">
+    <summary>
+      <span class="scholarship-heading">
+        <span class="scholarship-title">Essays</span>
+      </span>
+    </summary>
+    <div class="scholarship-body scholarship-list" id="essays-publications">
 
       <div class="scholarship-item">
         <img src="{{ site.baseurl }}/pub0.png"
@@ -344,9 +320,13 @@ body:has(.scholarship-page) > article > header h1 {
   </details>
 
   <!-- DISSERTATION -->
-  <details class="scholarship-group">
-    <summary>Dissertation</summary>
-    <div class="scholarship-list">
+  <details class="scholarship-group" id="dissertation">
+    <summary>
+      <span class="scholarship-heading">
+        <span class="scholarship-title">Dissertation</span>
+      </span>
+    </summary>
+    <div class="scholarship-body scholarship-list" id="dissertation-publications">
 
       <div class="scholarship-item">
         <p>
@@ -360,9 +340,13 @@ body:has(.scholarship-page) > article > header h1 {
   </details>
 
   <!-- PUBLIC SCHOLARSHIP -->
-  <details class="scholarship-group">
-    <summary>Public Scholarship</summary>
-    <div class="scholarship-list">
+  <details class="scholarship-group" id="public-scholarship">
+    <summary>
+      <span class="scholarship-heading">
+        <span class="scholarship-title">Public Scholarship</span>
+      </span>
+    </summary>
+    <div class="scholarship-body scholarship-list" id="public-scholarship-publications">
 
       <div class="scholarship-item">
         <img src="{{ site.baseurl }}/pub1.png"
