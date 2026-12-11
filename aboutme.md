@@ -3,112 +3,107 @@ layout: page
 title: "About Me"
 ---
 
-<!-- About Me: same seamless Paper palette and Roboto typography as Teaching Materials. -->
-
+<!-- Coordinated academic portfolio: matching Scholarship and Digital Projects. -->
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');
 
-/* Match the existing Jekyll page surface to the Teaching Materials paper color.
-   No additional inner panel; the outer site shell stays unchanged. */
 html:has(.about-page) body,
 body:has(.about-page) > article,
 body:has(.about-page) > article > header {
-  background-color: #f4efe4 !important;
+  background: #f4efe4 !important;
 }
-
-/* Jekyll generates the "About Me" heading outside .about-page. */
 body:has(.about-page) > article > header,
 body:has(.about-page) > article > header h1 {
-  text-align: center !important;
-  text-align-last: center !important;
+  text-align: left !important;
+  text-align-last: left !important;
 }
 body:has(.about-page) > article > header h1,
 body:has(.about-page) > article > header h1 a {
   color: #332f2b !important;
-  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  font-size: clamp(1.5rem, 3vw, 1.8rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.25;
+  letter-spacing: normal;
 }
-body:has(.about-page) > article > header h1 {
-  font-size: 1.7rem !important;
-}
-
 .about-page {
-  --about-ink: #332f2b;
-  --about-muted: #746b62;
-  --about-link: #7b2929;
-  --about-link-hover: #4f1717;
-
-  max-width: none;
-  margin: 0;
-  padding: 0;
-  background: transparent;
-  color: var(--about-ink);
-  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
-  font-size: 18px;
-  line-height: 1.68;
+  --ink: #332f2b;
+  --muted: #6e6359;
+  --accent: #802e30;
+  --rule: #d6c9b8;
+  --surface: #faf6ed;
+  --sans: Roboto, "Helvetica Neue", Arial, sans-serif;
+  box-sizing: border-box;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 0 0 1rem;
+  color: var(--ink);
+  font: 400 18px/1.68 var(--sans);
   text-align: left !important;
   text-align-last: auto !important;
+  overflow-wrap: anywhere;
+}
+.about-page *, .about-page *::before,
+.about-page *::after { box-sizing: border-box; }
+.about-page p, .about-page li,
+.about-page ul, .about-page summary {
+  font-family: var(--sans);
+  text-align: left !important;
+  text-align-last: auto !important;
+}
+.about-page a, .about-page a:visited {
+  color: var(--accent) !important;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+.about-page a:hover { color: #4f1717 !important; }
+.about-page a:focus-visible,
+.about-page summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 
 .about-page p {
   margin: 0 0 1.15em;
-  color: var(--about-ink);
-  font-family: inherit;
-  font-size: inherit;
-  line-height: inherit;
+  font: inherit;
   text-align: left !important;
   text-align-last: auto !important;
-  word-spacing: normal;
 }
-
-.about-page a,
-.about-page a:visited {
-  color: var(--about-link) !important;
-  text-underline-offset: 0.12em;
-}
-.about-page a:hover,
-.about-page a:focus {
-  color: var(--about-link-hover) !important;
-}
-
-/* Preserve the original floated-image composition. */
-.about-page .about-portrait {
-  display: block;
-  float: left;
-  width: 20%;
-  max-width: 170px;
-  height: auto;
-  margin: 0 1.5rem 1.25rem 0;
-}
-.about-page .about-harbor {
-  display: block;
-  float: right;
-  width: 35%;
-  height: auto;
-  margin: 0.25rem 0 1rem 1.5rem;
-}
-.about-page::after {
+.about-page::before {
   content: "";
   display: block;
-  clear: both;
+  width: 72px;
+  height: 2px;
+  margin: 0 0 1.5rem;
+  background: var(--accent);
 }
-
+.about-page .about-portrait,
+.about-page .about-harbor {
+  display: block;
+  height: auto;
+  padding: .3rem;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+}
+.about-page .about-portrait {
+  float: left;
+  width: 23%;
+  max-width: 190px;
+  margin: .25rem 1.5rem 1rem 0;
+}
+.about-page .about-harbor {
+  float: right;
+  width: 35%;
+  margin: .25rem 0 1rem 1.5rem;
+}
+.about-page::after { content: ""; display: block; clear: both; }
 @media (max-width: 540px) {
-  .about-page {
-    font-size: 17px;
-    line-height: 1.6;
-  }
-  body:has(.about-page) > article > header h1 {
-    font-size: 1.55rem !important;
-  }
-  .about-page .about-portrait {
-    width: 32%;
-    max-width: 140px;
-    margin-right: 1rem;
-  }
-  .about-page .about-harbor {
-    width: 43%;
-    margin-left: 1rem;
-  }
+  .about-page { font-size: 17px; line-height: 1.6; }
+  .about-page .about-portrait { width: 33%; max-width: 140px; margin-right: 1rem; }
+  .about-page .about-harbor { width: 43%; margin-left: 1rem; }
+}
+@media (max-width: 360px) {
+  .about-page .about-harbor { float: none; width: min(100%, 240px); margin: 1rem auto; }
 }
 </style>
 
